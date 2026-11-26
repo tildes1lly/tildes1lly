@@ -1,25 +1,19 @@
 # hi im steph
 solo FOSS developer specializing in nothing
 ## About me
-I make free & open source software as a hobby, if a project is discontinued, I got bored with it <br>
-My handle is @tildesilly everywhere else. Github is the only place I use @tildes1lly <br>
+I might still work on small things but I'm kinda burnt out from personal stuff so dont expect much :sob: <br>
+My handle is @tildesilly everywhere else. Github is the only place I use @tildes**1**lly <br>
 [Add me on discord](https://discord.com/users/1323156876359372831) to chat, for bugs/feature requests open a github issue <br>
-She/They 🏳️‍⚧️ (click [here](https://en.pronouns.page/@tildesilly) for more info)
+She/They 🏳️‍⚧️ (visit [here](https://en.pronouns.page/@tildesilly) for more info)
 ### Projects I'm working on
 
-- [sirenhead.gay](https://sirenhead.gay) - yes this is my actual website
-- [IMPALA](https://github.com/tildes1lly/IMPALA) - AUR helper I wrote in python
+- [Tildeful](https://tildeful.com) - Where shopping is EVIL.
 - [weatherfetch](https://github.com/tildes1lly/weatherfetch) - A weather CLI written in Rust
-- colon3
-- [THE SIREN CALLS](https://sirenhead.gay/tsc) (coming 2027 i swear)
+- [THE SIREN CALLS](https://sirenhead.gay/tsc) (coming ~~2027~~ 2028 i swear)
 
 ### My best work
 
-These are the projects I am most proud of:
+**[weatherfetch](https://github.com/tildes1lly/weatherfetch)** <br>
+i made this to impress my now wife and it clearly worked out ^^
 
-- [IMPALA](https://github.com/tildes1lly/IMPALA)
-- [weatherfetch](https://github.com/tildes1lly/weatherfetch)
-
-### Support me
-I make no money from my projects. If you use/enjoy my work, please consider donating:<br>
-[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/V7V71WWUDA)
+### Less corporate bio [here](https://steph.tildeful.com)
